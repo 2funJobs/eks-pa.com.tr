@@ -9,6 +9,13 @@ import { getProducts } from '@/lib/content-store'
 import { getDictionary } from '@/lib/dictionary'
 import { route, detailHref, type Locale } from '@/lib/i18n'
 
+const productVideos: Record<string, string> = {
+  dasbase: 'https://www.youtube-nocookie.com/embed/kwpfiUib--0?si=Q21W4lEMzoE9hjpK&cc_load_policy=0&vq=hd1080&playsinline=1',
+  vultureeye: 'https://www.youtube-nocookie.com/embed/J5WOdj_ylyE?cc_load_policy=0&vq=hd1080&playsinline=1',
+  'vision-qa': 'https://www.youtube-nocookie.com/embed/XGs8FxOB3UA?si=PqBkUIFwFhjw6uhY&cc_load_policy=0&vq=hd1080&playsinline=1',
+  ebiokec: 'https://www.youtube-nocookie.com/embed/CYVlslfMgJ0?cc_load_policy=0&vq=hd1080&playsinline=1',
+}
+
 export function ProductDetailView({ locale, slug }: { locale: Locale; slug: string }) {
   const d = getDictionary(locale)
   const product = getProducts(locale).find((p) => p.slug === slug)
@@ -34,8 +41,8 @@ export function ProductDetailView({ locale, slug }: { locale: Locale; slug: stri
             ? `Discover how ${product.name} supports secure, measurable and sustainable operations.`
             : `${product.name} ile güvenli, ölçülebilir ve sürdürülebilir operasyonların nasıl desteklendiğini keşfedin.`
         }
-        src={product.slug === 'dasbase' ? 'https://www.youtube-nocookie.com/embed/kwpfiUib--0?si=Q21W4lEMzoE9hjpK&cc_load_policy=0&vq=hd1080&playsinline=1' : product.slug === 'vultureeye' ? 'https://www.youtube-nocookie.com/embed/J5WOdj_ylyE?cc_load_policy=0&vq=hd1080&playsinline=1' : product.slug === 'vision-qa' ? 'https://www.youtube-nocookie.com/embed/XGs8FxOB3UA?si=PqBkUIFwFhjw6uhY&cc_load_policy=0&vq=hd1080&playsinline=1' : undefined}
-        embed={product.slug === 'dasbase' || product.slug === 'vultureeye' || product.slug === 'vision-qa'}
+        src={productVideos[product.slug]}
+        embed={product.slug in productVideos}
         poster="/images/dijital-arsiv-video-poster.png"
       />
 
