@@ -165,6 +165,16 @@ export interface Dictionary {
     solutionEyebrow: string
     solutionTitle: string
     solutionDescription: string
+    vmsTitle: string
+    vmsDescription: string
+    visionTitle: string
+    visionDescription: string
+    enterpriseTitle: string
+    enterpriseDescription: string
+    automationTitle: string
+    automationDescription: string
+    identityTitle: string
+    identityDescription: string
     productEyebrow: string
     productTitle: string
     productDescription: string
@@ -393,6 +403,22 @@ const tr: Dictionary = {
     solutionTitle: 'Dijital Arşiv nasıl çalışır?',
     solutionDescription:
       'Kağıt ve dağınık belgeyi güvenli, aranabilir ve denetlenebilir kurumsal bilgiye dönüştüren uçtan uca akışı izleyin.',
+    vmsTitle: 'VultureEye iş başında nasıl çalışır?',
+    vmsDescription:
+      'Kameralardan gelen görüntünün tek bir operasyon ekranında nasıl izlendiğini, olaylara nasıl müdahale edildiğini ve kayıtların nasıl yönetildiğini izleyin.',
+    visionTitle: 'Vision QA iş başında nasıl çalışır?',
+    visionDescription:
+      'Kamera görüntüsünün nasıl sayım, kalite ve anomali kararına dönüştürüldüğünü ve sonuçların operasyona nasıl bildirildiğini izleyin.',
+    enterpriseTitle: 'Kurumsal yapay zekâ, iş süreçleri ve no-code operasyon',
+    enterpriseDescription:
+      'Kurumsal uygulamaların, iş süreçlerinin ve yapay zekâ destekli otomasyonun kod yazmadan tek bir operasyon katmanında nasıl birleştiğini izleyin.',
+    automationTitle: 'AIPS: Yapay zekâ destekli satın alma katmanı',
+    automationDescription:
+        'Satın alma süreçlerinin yapay zekâ ve robotik otomasyonla talepten onaya kadar uçtan uca nasıl yürütüldüğünü izleyin.',
+      identityTitle: 'eBioKEC: Biyometrik kimlik doğrulama',
+      identityDescription:
+        'Kimlik kartı okuma ve biyometrik doğrulamanın tek bir akışta, denetim iziyle birlikte nasıl çalıştığını izleyin.',
+
     productEyebrow: 'Ürün Demosu',
     productTitle: 'DASBase ile dijital arşiv',
     productDescription:
@@ -629,6 +655,22 @@ const en: Dictionary = {
     solutionTitle: 'How does the Digital Archive work?',
     solutionDescription:
       'Watch the end-to-end flow that turns paper and scattered documents into secure, searchable and auditable enterprise knowledge.',
+    vmsTitle: 'How does VultureEye work in the field?',
+    vmsDescription:
+      'See how camera feeds are monitored from a single operations screen, how incidents are handled and how recordings are managed.',
+    visionTitle: 'How does Vision QA work in the field?',
+    visionDescription:
+      'See how camera images are turned into counting, quality and anomaly decisions, and how results are reported back to operations.',
+    enterpriseTitle: 'Enterprise AI, business processes and no-code operations',
+    enterpriseDescription:
+      'See how enterprise applications, business processes and AI-driven automation come together in a single operations layer without writing code.',
+    automationTitle: 'AIPS: The AI-powered procurement layer',
+    automationDescription:
+        'See how procurement runs end to end, from request to approval, with AI and robotic process automation.',
+      identityTitle: 'eBioKEC: Biometric identity verification',
+      identityDescription:
+        'See how ID card reading and biometric verification work together in a single flow with a full audit trail.',
+
     productEyebrow: 'Product Demo',
     productTitle: 'Digital archiving with DASBase',
     productDescription:
