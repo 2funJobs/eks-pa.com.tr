@@ -79,6 +79,10 @@ export function getFooterNav(locale: Locale): FooterColumn[] {
     {
       title: f.groupLegal,
       links: [
+        // Turkish only: there is no approved English version of the policy.
+        ...(locale === 'tr'
+          ? [{ label: 'Entegre Yönetim Sistemi Politikası', href: '/politikalarimiz' }]
+          : []),
         { label: locale === 'en' ? 'Data Protection Notice' : 'KVKK Aydınlatma Metni', href: route(locale, 'kvkk') },
         { label: locale === 'en' ? 'Privacy Policy' : 'Gizlilik Politikası', href: route(locale, 'privacy') },
         { label: locale === 'en' ? 'Cookie Policy' : 'Çerez Politikası', href: route(locale, 'cookies') },

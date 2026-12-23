@@ -49,6 +49,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const staticRoutes = staticKeys.flatMap((s) => pair(s.key, s))
 
+  // Turkish only, so it has no hreflang pair.
+  const policyRoute: MetadataRoute.Sitemap = [
+    { url: `${base}/politikalarimiz`, lastModified: now, changeFrequency: 'yearly', priority: 0.5 },
+  ]
+
   // Detail routes share slugs across locales.
   const solutionRoutes = getSolutions('tr').flatMap((s) =>
     pair('solutions', { slug: s.slug, changeFrequency: 'monthly', priority: 0.7 }),
@@ -63,5 +68,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     pair('insights', { slug: i.slug, changeFrequency: 'yearly', priority: 0.6 }),
   )
 
-  return [...home, ...staticRoutes, ...solutionRoutes, ...productRoutes, ...sectorRoutes, ...insightRoutes]
+  return [...home, ...staticRoutes, ...policyRoute, ...solutionRoutes, ...productRoutes, ...sectorRoutes, ...insightRoutes]
 }

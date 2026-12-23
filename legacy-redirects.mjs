@@ -23,8 +23,8 @@ const legacyPaths = {
   '/İş-ortaklarımız': '/',
 
   // Politikalar ("kopyası-misyon-vizyon" was the older address of the policies page)
-  '/politikalarımız': '/kvkk',
-  '/kopyası-misyon-vizyon': '/kvkk',
+  '/politikalarımız': '/politikalarimiz',
+  '/kopyası-misyon-vizyon': '/politikalarimiz',
   '/gizlilik-politikası': '/gizlilik',
   '/çerez-politikası': '/cerez-politikasi',
 
